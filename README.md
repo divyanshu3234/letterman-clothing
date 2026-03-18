@@ -2,7 +2,7 @@
 
 Interactive 3D t-shirt configurator. Rotate the shirt 360°, pick a color from 35 options, and place a logo on predefined zones (chest, back, sleeves).
 
-Live: https://cysec-wht24.github.io/letterman-clothing/
+Live: (https://divyanshu3234.github.io/letterman-clothing/)
 
 ---
 
@@ -12,7 +12,7 @@ Live: https://cysec-wht24.github.io/letterman-clothing/
 
 ```bash
 # Clone the repo
-git clone https://github.com/cysec-wht24/letterman-clothing.git
+git clone https://github.com/divyanshu3234/letterman-clothing.git
 cd letterman-clothing
 
 # Install dependencies
@@ -36,7 +36,7 @@ npm run build
 git push origin main
 ```
 
-Live URL updates automatically at `https://cysec-wht24.github.io/letterman-clothing/`
+Live URL updates automatically at `(https://divyanshu3234.github.io/letterman-clothing/)`
 
 ---
 
